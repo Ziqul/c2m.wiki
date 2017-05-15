@@ -10,7 +10,7 @@ _2. length of line (without tabulation)._
 ```javascript
 var result = [
     {
-        tab_size: <tabulation size>,
+        tab_length: <tabulation length>,
         length: <string length>
     },
     {
